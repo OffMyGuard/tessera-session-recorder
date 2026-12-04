@@ -1,0 +1,15 @@
+schema_version = "1.0.0"
+
+id = "tessera_session_recorder"
+version = "0.1.0"
+name = "Tessera Session Recorder"
+tagline = "Record what you or your agent did in Blender to local files"
+maintainer = "Tessera"
+type = "add-on"
+
+blender_version_min = "4.2.0"
+
+license = ["SPDX:GPL-3.0-or-later"]
+
+[permissions]
+files = "Write session recordings to a folder you choose"

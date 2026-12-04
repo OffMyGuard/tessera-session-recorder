@@ -1,0 +1,19 @@
+name: Feature Request
+description: Suggest an improvement to recording, replay, or agent traces
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Workflow / Problem
+      description: What are you trying to do in Blender or with an AI agent?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      description: How should Tessera Session Recorder handle it?
+    validations:
+      required: true

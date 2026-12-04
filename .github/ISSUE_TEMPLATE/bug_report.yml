@@ -1,0 +1,41 @@
+name: Bug Report
+description: Report a recording, replay, or explain issue
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: blender_version
+    attributes:
+      label: Blender Version
+      placeholder: "e.g. 5.0.1 or 4.2.23 LTS"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating System
+      options:
+        - Windows
+        - macOS
+        - Linux
+    validations:
+      required: true
+  - type: input
+    id: addon_version
+    attributes:
+      label: Add-on Version
+      placeholder: "e.g. 0.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Replay Report / Logs (Optional)
+      description: Check any recording or replay report before sharing — redaction is automatic but heuristic.

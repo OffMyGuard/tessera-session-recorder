@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+dist/
+build/
+*.zip.tmp
+# never commit recordings
+Tessera Recordings/
+recordings/
+*.jsonl
+# internal verification records: keep out of the published repository
+VERIFY.md
+verify_evidence/
+_fix_backup_*/
